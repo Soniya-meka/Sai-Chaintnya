@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka+One&display=swap');
+@import url('https://fonts.cdnfonts.com/css/ethnocentric');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light;
+  background-color: #ffffff;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-content: center;
+  min-width: 320px;
+  min-height: 100vh;
+  color: #1a1a1a;
+  background-color: #ffffff;
+  position: relative;
+}
+
+@keyframes dancing {
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  25% {
+    transform: translateY(-4px);
+  }
+
+  75% {
+    transform: translateY(4px);
+  }
+}
+
+.dancing-letter {
+  display: inline-block;
+  animation: dancing 2s ease-in-out infinite;
+}
+
+.green-gradient-text {
+  display: inline-flex;
+  gap: 0.05em;
+}
+
+.green-gradient-text .dancing-letter {
+  background-image: linear-gradient(to bottom, #10b981, #059669, #047857);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+}
+
+/* Rainbow school name — matches AKSHARA HIGH SCHOOL image style */
+.rainbow-school-text {
+  font-family: 'Fredoka One', cursive; /* Match the rounded bubbly font from the logo */
+  display: inline-flex;
+  gap: 0.1em;
+  letter-spacing: 0.02em; /* Adjusted letter spacing to be more natural for Fredoka */
+  text-transform: uppercase;
+  text-shadow: 1px 1px 0px rgba(255, 255, 255, 0.5); /* subtle offset to match the sticker-like look if applicable */
+}
+
+.rainbow-school-text .dancing-letter {
+  display: inline-block;
+}
+
+.no-animation .dancing-letter {
+  animation: none !important;
+}
+
+.rainbow-school-text .dancing-letter:nth-child(1) { color: #ef2a24; }
+.rainbow-school-text .dancing-letter:nth-child(2) { color: #f07f2e; }
+.rainbow-school-text .dancing-letter:nth-child(3) { color: #3a3897; }
+.rainbow-school-text .dancing-letter:nth-child(4) { color: #5a2d8a; }
+.rainbow-school-text .dancing-letter:nth-child(5) { color: #5a2d8a; }
+.rainbow-school-text .dancing-letter:nth-child(6) { color: #cd1278; }
+.rainbow-school-text .dancing-letter:nth-child(7) { color: #5a2d8a; }
+
+.rainbow-school-text .dancing-letter:nth-child(9) { color: #cd1278; }
+.rainbow-school-text .dancing-letter:nth-child(10) { color: #5a2d8a; }
+.rainbow-school-text .dancing-letter:nth-child(11) { color: #5a2d8a; }
+.rainbow-school-text .dancing-letter:nth-child(12) { color: #1e459f; }
+
+.rainbow-school-text .dancing-letter:nth-child(14) { color: #1e459f; }
+.rainbow-school-text .dancing-letter:nth-child(15) { color: #0270a2; }
+.rainbow-school-text .dancing-letter:nth-child(16) { color: #019482; }
+.rainbow-school-text .dancing-letter:nth-child(17) { color: #01a8a7; }
+.rainbow-school-text .dancing-letter:nth-child(18) { color: #0190d1; }
+.rainbow-school-text .dancing-letter:nth-child(19) { color: #692d90; }
