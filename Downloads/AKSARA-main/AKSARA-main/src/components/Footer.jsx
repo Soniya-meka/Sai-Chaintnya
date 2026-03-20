@@ -10,11 +10,11 @@ const Footer = () => {
           {/* Brand Section */}
           <div className="space-y-6">
             <div className="flex items-center space-x-3">
-              <div className="w-12 h-12 bg-white rounded-full p-2">
-                <img src="/src/assets/logo_premium.png" alt="Logo" className="w-full h-full object-contain" />
+              <div className="w-12 h-12 p-1">
+                <img src="/src/assets/logo_official.png" alt="Logo" className="w-full h-full object-contain" />
               </div>
               <div className="flex flex-col">
-                <DancingText text="AKSHARA HIGH SCHOOL" className="text-xl font-black rainbow-school-text no-animation" />
+                <DancingText text="AKSHARA HIGH SCHOOL" className="text-xl font-black rainbow-school-text text-[#EF2A24]" />
                 <span className="text-[10px] text-red-500 font-black leading-none tracking-wider">NAWABPET, TIRUPATI</span>
               </div>
             </div>
@@ -83,7 +83,7 @@ const Footer = () => {
                   href="#"
                   className="w-10 h-10 rounded-lg bg-[#1E293B] flex items-center justify-center text-slate-300 hover:bg-[#334155] hover:text-white transition-all text-xs font-bold"
                 >
-                  {social.label}
+                <social.icon size={20} />
                 </a>
               ))}
             </div>
@@ -93,7 +93,7 @@ const Footer = () => {
         {/* Copyright */}
         <div className="pt-8 border-t border-slate-800/50 text-center">
           <p className="text-slate-500 text-xs font-medium tracking-wide">
-            © {new Date().getFullYear()} <DancingText text="AKSHARA HIGH SCHOOL" className="rainbow-school-text no-animation" /> - All Rights Reserved.
+            © {new Date().getFullYear()} <DancingText text="AKSHARA HIGH SCHOOL" className="rainbow-school-text text-[#EF2A24]" /> - All Rights Reserved.
           </p>
         </div>
       </div>

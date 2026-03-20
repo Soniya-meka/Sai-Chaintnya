@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Phone, Mail, Facebook, Youtube, Instagram, Menu, X } from 'lucide-react';
+import { Menu, X, Phone, Mail, Instagram, Facebook, Youtube } from 'lucide-react';
 
 import DancingText from './DancingText';
 
@@ -34,11 +34,11 @@ const Navbar = () => {
         <div className="flex justify-between items-center max-w-7xl mx-auto">
           {/* Logo Section */}
           <div className="flex items-center space-x-4">
-            <img src="/src/assets/logo_premium.png" alt="Logo" className="w-14 h-14 object-contain" />
+            <img src="/src/assets/logo_official.png" alt="Logo" className="w-14 h-14 object-contain" />
             <div className="flex flex-col">
-              <DancingText
-                text="AKSHARA HIGH SCHOOL"
-                className="text-xl md:text-2xl font-black rainbow-school-text no-animation leading-none text-left"
+              <DancingText 
+                text="AKSHARA HIGH SCHOOL" 
+                className="text-xl md:text-2xl font-black rainbow-school-text text-[#EF2A24] leading-none text-left"
               />
               <span className="text-[12px] md:text-[14px] text-red-600 font-black mt-1 uppercase tracking-wider text-left">NAWABPET, TIRUPATI</span>
             </div>

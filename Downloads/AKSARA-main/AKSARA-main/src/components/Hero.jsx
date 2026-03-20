@@ -41,7 +41,7 @@ const Hero = () => {
   };
 
   return (
-    <div className="relative w-full h-[500px] md:h-[700px] overflow-hidden bg-slate-900 group">
+    <div className="relative w-full h-[500px] md:h-[700px] overflow-hidden bg-transparent group">
       <AnimatePresence mode="wait">
         <motion.div
           key={current}
@@ -49,11 +49,11 @@ const Hero = () => {
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
           transition={{ duration: 0.8 }}
-          className="absolute inset-0"
+          className="absolute inset-0 z-0"
         >
           {/* Background Layer: Blurred and Stretched to fill edges (Mirror Effect) */}
           <div 
-            className="absolute inset-0 bg-cover bg-center blur-2xl scale-110 opacity-50"
+            className="absolute inset-0 bg-cover bg-center blur-2xl scale-110 opacity-30"
             style={{ backgroundImage: `url("${slides[current].image}")` }}
           />
           
@@ -63,9 +63,9 @@ const Hero = () => {
             style={{ backgroundImage: `url("${slides[current].image}")` }}
           />
 
-          {/* Subtle Contrast Overlays */}
-          <div className="absolute inset-0 bg-black/10 z-20" />
-          <div className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-black/40 to-transparent z-20" />
+          {/* Subtle Contrast Overlays for Light Theme */}
+          <div className="absolute inset-0 bg-white/20 z-20" />
+          <div className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-[#f8fafc]/80 to-transparent z-20" />
         </motion.div>
       </AnimatePresence>
 
@@ -103,18 +103,7 @@ const Hero = () => {
         <ChevronRight size={40} strokeWidth={3} />
       </button>
 
-      {/* Modern Pagination Indicators (Dots like the reference) */}
-      <div className="absolute bottom-10 left-1/2 -translate-x-1/2 flex space-x-4 z-40">
-        {slides.map((_, i) => (
-          <button
-            key={i}
-            onClick={() => setCurrent(i)}
-            className={`transition-all duration-500 rounded-full border-2 border-white shadow-md ${
-              current === i ? "w-10 h-3 bg-white border-white" : "w-3 h-3 bg-white/40 hover:bg-white"
-            }`}
-          />
-        ))}
-      </div>
+{/* Pagination Indicators Removed as requested */}
     </div>
   );
 };
